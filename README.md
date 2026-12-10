@@ -125,12 +125,15 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 - **Fattura elettronica** verso privati, aziende e Pubblica Amministrazione, con invio e ricezione diretti
   dallo SDI e i controlli fiscali prima dell'invio.
 - **Preventivi, ordini, DDT** e fatture che nascono l'una dall'altra, con stampa e invio per email.
+- **Clienti e fornitori** con la scheda che si compila da sola dalla partita IVA, persone di riferimento e
+  scadenze proprie del singolo cliente.
 - **Magazzino** con giacenze, depositi, varianti, lotti e matricole.
 - **Scadenze**, incassi, pagamenti, RiBa e SDD; **prima nota** di casse, conti e carte; registri IVA.
 - **Settori** (centri di costo e di ricavo) e **statistiche** per capire quale ramo dell'attività rende di più.
 - **Agenti** con la loro area riservata e le provvigioni, più aziende nello stesso programma, **API e webhook**.
 - **Passa a Nanus** da Easyfatt, Invoicex o Fatture in Cloud portando con te l'archivio, e scarica tutti i
   tuoi dati quando vuoi.
+- **Anche senza mouse**: Tab tra campi e linguette, frecce tra le righe, Ctrl+S per salvare.
 
 Tutte le funzioni: [nanus.it/funzionalita](https://nanus.it/funzionalita) ·
 Novità di ogni versione: [nanus.it/novita](https://nanus.it/novita)
@@ -209,6 +212,8 @@ This repository only hosts the **desktop app installers**.
   when you close it, or right away with **Update now**.
 - **Checksums:** every release includes `SHA256SUMS.txt`.
 - **Your data** stays in a folder on your computer, with a daily backup (last 14 kept).
+- **Fast data entry:** new contacts filled in from the VAT number, and the whole app usable with the
+  keyboard alone (Tab between fields and tabs, arrows between lines, Ctrl+S to save).
 - **Switching:** bring your archive from Easyfatt, Invoicex or Fatture in Cloud, and download all your data
   whenever you want.
 - **Free plan:** up to 100 documents a year on the desktop app. Plans: [nanus.it/en/pricing](https://nanus.it/en/pricing).
