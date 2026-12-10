@@ -33,8 +33,9 @@ Nel browser, sullo smartphone e sul computer, anche senza connessione.
 <br>
 
 <p align="center">
-  <img src=".github/assets/fatture.webp" alt="Elenco delle fatture in Nanus" width="88%">
+  <img src=".github/assets/fattura.gif" alt="Animazione: in Nanus si crea una fattura scegliendo il cliente e gli articoli dal codice, e la si emette" width="88%">
 </p>
+<p align="center"><sub>Una fattura dall'inizio all'emissione, registrata sull'app con i dati di un'azienda d'esempio.</sub></p>
 
 ---
 
@@ -121,13 +122,18 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 <tr>
 <td width="62%" valign="top">
 
-- **Fattura elettronica** verso privati, aziende e Pubblica Amministrazione, con invio e ricezione dallo SDI
-  e i controlli fiscali prima dell'invio.
+- **Fattura elettronica** verso privati, aziende e Pubblica Amministrazione, con invio e ricezione diretti
+  dallo SDI e i controlli fiscali prima dell'invio.
 - **Preventivi, ordini, DDT** e fatture che nascono l'una dall'altra, con stampa e invio per email.
+- **Clienti e fornitori** con la scheda che si compila da sola dalla partita IVA, persone di riferimento e
+  scadenze proprie del singolo cliente.
 - **Magazzino** con giacenze, depositi, varianti, lotti e matricole.
-- **Scadenze**, incassi, pagamenti, RiBa e SDD; **prima nota** e registri IVA.
-- **Agenti** e provvigioni, **statistiche** e più aziende nello stesso programma.
-- **Passa a Nanus** da Easyfatt o Invoicex portando con te l'archivio, e scarica tutti i tuoi dati quando vuoi.
+- **Scadenze**, incassi, pagamenti, RiBa e SDD; **prima nota** di casse, conti e carte; registri IVA.
+- **Settori** (centri di costo e di ricavo) e **statistiche** per capire quale ramo dell'attività rende di più.
+- **Agenti** con la loro area riservata e le provvigioni, più aziende nello stesso programma, **API e webhook**.
+- **Passa a Nanus** da Easyfatt, Invoicex o Fatture in Cloud portando con te l'archivio, e scarica tutti i
+  tuoi dati quando vuoi.
+- **Anche senza mouse**: Tab tra campi e linguette, frecce tra le righe, Ctrl+S per salvare.
 
 Tutte le funzioni: [nanus.it/funzionalita](https://nanus.it/funzionalita) ·
 Novità di ogni versione: [nanus.it/novita](https://nanus.it/novita)
@@ -139,11 +145,30 @@ Novità di ogni versione: [nanus.it/novita](https://nanus.it/novita)
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="50%"><img src=".github/assets/fatture.webp" alt="Elenco delle fatture con lo stato di consegna allo SDI"></td>
+<td width="50%"><img src=".github/assets/scadenze.webp" alt="Scadenzario con incassi e pagamenti"></td>
+</tr>
+<tr>
+<td align="center"><sub>Fatture e stato di consegna allo SDI</sub></td>
+<td align="center"><sub>Scadenze, incassi e pagamenti</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src=".github/assets/prima-nota.webp" alt="Prima nota con i saldi di casse, conti e carte"></td>
+<td width="50%"><img src=".github/assets/settori.webp" alt="Ricavi e costi per settore nelle statistiche"></td>
+</tr>
+<tr>
+<td align="center"><sub>Prima nota di casse, conti e carte</sub></td>
+<td align="center"><sub>Ricavi e costi per settore</sub></td>
+</tr>
+</table>
+
 ## I tuoi dati
 
 - Sull'app desktop i dati stanno **in una cartella del tuo computer** e Nanus funziona anche senza connessione.
 - Ogni giorno Nanus fa da solo una copia dei dati e conserva le ultime 14: le ripristini da
-  Impostazioni → Backup e ripristino.
+  Impostazioni → Importazione e backup → Backup e ripristino.
 - Con un piano a pagamento l'app desktop può anche lavorare **collegata al cloud**, con gli stessi dati che vedi
   nel browser.
 
@@ -167,9 +192,10 @@ Per segnalare un problema scrivici all'indirizzo di assistenza: in questo reposi
 
 ## English
 
-**Nanus** is Italian e-invoicing and business management software: e-invoices through the SDI, quotes, orders,
-delivery notes, inventory, due dates and accounting, in the browser, on your phone and on your computer, also
-offline. This repository only hosts the **desktop app installers**.
+**Nanus** is Italian e-invoicing and business management software: e-invoices sent and received directly
+through the SDI, quotes, orders, delivery notes, inventory, due dates, cash book, cost and revenue centres,
+sales agents, reports, API and webhooks, in the browser, on your phone and on your computer, also offline.
+This repository only hosts the **desktop app installers**.
 
 | System | File | Requirements |
 |---|---|---|
@@ -186,6 +212,10 @@ offline. This repository only hosts the **desktop app installers**.
   when you close it, or right away with **Update now**.
 - **Checksums:** every release includes `SHA256SUMS.txt`.
 - **Your data** stays in a folder on your computer, with a daily backup (last 14 kept).
+- **Fast data entry:** new contacts filled in from the VAT number, and the whole app usable with the
+  keyboard alone (Tab between fields and tabs, arrows between lines, Ctrl+S to save).
+- **Switching:** bring your archive from Easyfatt, Invoicex or Fatture in Cloud, and download all your data
+  whenever you want.
 - **Free plan:** up to 100 documents a year on the desktop app. Plans: [nanus.it/en/pricing](https://nanus.it/en/pricing).
 - **Help:** [manuals](https://nanus.it/en/manuals) · [info@nanus.it](mailto:info@nanus.it)
 
