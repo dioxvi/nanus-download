@@ -129,6 +129,9 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   scadenze proprie del singolo cliente.
 - **Magazzino** con giacenze, depositi, varianti, lotti e matricole.
 - **Scadenze**, incassi, pagamenti, RiBa e SDD; **prima nota** di casse, conti e carte; registri IVA.
+- **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
+  leggibili in un PDF ordinato, oltre al foglio dell'Agenzia delle Entrate.
+- **Stampe con il tuo modello**: logo, colori e testi, e un modello diverso per ogni tipo di documento, se vuoi.
 - **Settori** (centri di costo e di ricavo) e **statistiche** per capire quale ramo dell'attività rende di più.
 - **Agenti** con la loro area riservata e le provvigioni, più aziende nello stesso programma, **API e webhook**.
 - **Passa a Nanus** da Easyfatt, Invoicex o Fatture in Cloud portando con te l'archivio, e scarica tutti i
@@ -224,6 +227,9 @@ This repository only hosts the **desktop app installers**.
   payment methods.
 - **A Back button that remembers your path:** from any page you return to the one you came from, as in a
   browser, with the section's list next to it.
+- **Supplier invoices:** recorded with **Record** (expense account, instalments, VAT accrual date) and
+  readable as a tidy PDF, besides the Revenue Agency sheet; a different print template for each document
+  type, if you want.
 - **Switching:** bring your archive from Easyfatt, Invoicex or Fatture in Cloud, and download all your data
   whenever you want.
 - **Free plan:** up to 100 documents a year on the desktop app. Plans: [nanus.it/en/pricing](https://nanus.it/en/pricing).
