@@ -133,9 +133,12 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 - **Agenti** con la loro area riservata e le provvigioni, più aziende nello stesso programma, **API e webhook**.
 - **Passa a Nanus** da Easyfatt, Invoicex o Fatture in Cloud portando con te l'archivio, e scarica tutti i
   tuoi dati quando vuoi.
-- **Elenchi come un foglio di calcolo**: riga dei totali in fondo, selezione delle righe con le caselle,
-  Ctrl e Maiusc, filtro sotto ogni colonna con la tendina per stati e pagamenti.
-- **Anche senza mouse**: Tab tra campi e linguette, frecce tra le righe, Ctrl+S per salvare.
+- **Elenchi come un foglio di calcolo**: imponibile accanto al totale, riga dei totali in fondo, selezione
+  delle righe con le caselle, Ctrl e Maiusc, filtro sotto ogni colonna con la tendina per stati e pagamenti.
+- **Indietro che ricorda il percorso**: da ogni pagina torni a quella da cui sei arrivato, come nel browser,
+  con l'elenco della sezione accanto.
+- **Anche senza mouse**: Tab tra campi e linguette, frecce tra le righe, Ctrl+S per salvare, Esc per tornare
+  indietro.
 
 Tutte le funzioni: [nanus.it/funzionalita](https://nanus.it/funzionalita) ·
 Novità di ogni versione: [nanus.it/novita](https://nanus.it/novita)
@@ -215,9 +218,12 @@ This repository only hosts the **desktop app installers**.
 - **Checksums:** every release includes `SHA256SUMS.txt`.
 - **Your data** stays in a folder on your computer, with a daily backup (last 14 kept).
 - **Fast data entry:** new contacts filled in from the VAT number, and the whole app usable with the
-  keyboard alone (Tab between fields and tabs, arrows between lines, Ctrl+S to save).
-- **Lists like a spreadsheet:** a totals row at the bottom, row selection with checkboxes, Ctrl and
-  Shift, and a filter under every column, with a dropdown for statuses and payment methods.
+  keyboard alone (Tab between fields and tabs, arrows between lines, Ctrl+S to save, Esc to go back).
+- **Lists like a spreadsheet:** net amount next to the total, a totals row at the bottom, row selection
+  with checkboxes, Ctrl and Shift, and a filter under every column, with a dropdown for statuses and
+  payment methods.
+- **A Back button that remembers your path:** from any page you return to the one you came from, as in a
+  browser, with the section's list next to it.
 - **Switching:** bring your archive from Easyfatt, Invoicex or Fatture in Cloud, and download all your data
   whenever you want.
 - **Free plan:** up to 100 documents a year on the desktop app. Plans: [nanus.it/en/pricing](https://nanus.it/en/pricing).
