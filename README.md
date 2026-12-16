@@ -132,6 +132,7 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
   leggibili in un PDF ordinato, oltre al foglio dell'Agenzia delle Entrate.
 - **Stampe con il tuo modello**: logo, colori e testi, e un modello diverso per ogni tipo di documento, se vuoi.
+  Nei documenti da pagare con bonifico le coordinate bancarie complete: intestatario, banca, IBAN e BIC/SWIFT.
 - **Settori** (centri di costo e di ricavo) e **statistiche** per capire quale ramo dell'attività rende di più.
 - **Agenti** con la loro area riservata e le provvigioni, più aziende nello stesso programma, **API e webhook**.
 - **Passa a Nanus** da Easyfatt, Invoicex o Fatture in Cloud portando con te l'archivio, e scarica tutti i
@@ -140,6 +141,8 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   delle righe con le caselle, Ctrl e Maiusc, filtro sotto ogni colonna con la tendina per stati e pagamenti.
 - **Indietro che ricorda il percorso**: da ogni pagina torni a quella da cui sei arrivato, come nel browser,
   con l'elenco della sezione accanto.
+- **Menu a tua misura**: una voce diretta per note di credito, parcelle, pro forma e gli altri tipi di
+  documento che usi di più.
 - **Anche senza mouse**: Tab tra campi e linguette, frecce tra le righe, Ctrl+S per salvare, Esc per tornare
   indietro.
 
@@ -227,6 +230,10 @@ This repository only hosts the **desktop app installers**.
   payment methods.
 - **A Back button that remembers your path:** from any page you return to the one you came from, as in a
   browser, with the section's list next to it.
+- **A menu that fits you:** a direct item for credit notes, professional fee invoices, pro forma and the
+  other document types you use most.
+- **Bank transfers from abroad too:** documents payable by bank transfer show the full bank details, with
+  account holder, bank, IBAN and BIC/SWIFT.
 - **Supplier invoices:** recorded with **Record** (expense account, instalments, VAT accrual date) and
   readable as a tidy PDF, besides the Revenue Agency sheet; a different print template for each document
   type, if you want.
