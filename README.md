@@ -123,7 +123,8 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 <td width="62%" valign="top">
 
 - **Fattura elettronica** verso privati, aziende e Pubblica Amministrazione, con invio e ricezione diretti
-  dallo SDI e i controlli fiscali prima dell'invio.
+  dallo SDI e i controlli fiscali prima dell'invio. Lo stato di consegna è sempre chiaro, anche quando lo SDI
+  mette la fattura nel cassetto fiscale del cliente: «Consegnata (cassetto fiscale)».
 - **Preventivi, ordini, DDT** e fatture che nascono l'una dall'altra, con stampa e invio per email.
 - **Clienti e fornitori** con la scheda che si compila da sola dalla partita IVA, persone di riferimento e
   scadenze proprie del singolo cliente.
@@ -133,6 +134,7 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   leggibili in un PDF ordinato, oltre al foglio dell'Agenzia delle Entrate.
 - **Stampe con il tuo modello**: logo, colori e testi, e un modello diverso per ogni tipo di documento, se vuoi.
   Nei documenti da pagare con bonifico le coordinate bancarie complete: intestatario, banca, IBAN e BIC/SWIFT.
+  Il pagamento sta sotto i totali in fatture, preventivi, pro forma e ordini.
 - **Settori** (centri di costo e di ricavo) e **statistiche** per capire quale ramo dell'attività rende di più.
 - **Agenti** con la loro area riservata e le provvigioni, più aziende nello stesso programma, **API e webhook**.
 - **Passa a Nanus** da Easyfatt, Invoicex o Fatture in Cloud portando con te l'archivio, e scarica tutti i
@@ -186,8 +188,10 @@ Novità di ogni versione: [nanus.it/novita](https://nanus.it/novita)
 ## Piani
 
 Il piano **Free** è gratuito sull'app desktop, fino a 100 documenti l'anno, con gli stessi controlli fiscali dei
-piani a pagamento. Cloud, invio automatico allo SDI, magazzino e più persone al lavoro sono nei piani
-Essenziale, Pro e Business. Dettagli e prezzi: [nanus.it/prezzi](https://nanus.it/prezzi).
+piani a pagamento. Con il piano Free i PDF dei documenti portano in fondo alla pagina una riga piccola e chiara,
+«Documento creato con Nanus - nanus.it»; con i piani a pagamento non c'è. Cloud, invio automatico allo SDI,
+magazzino e più persone al lavoro sono nei piani Essenziale, Pro e Business. Dettagli e prezzi:
+[nanus.it/prezzi](https://nanus.it/prezzi).
 
 ## Aiuto e contatti
 
@@ -233,13 +237,18 @@ This repository only hosts the **desktop app installers**.
 - **A menu that fits you:** a direct item for credit notes, professional fee invoices, pro forma and the
   other document types you use most.
 - **Bank transfers from abroad too:** documents payable by bank transfer show the full bank details, with
-  account holder, bank, IBAN and BIC/SWIFT.
+  account holder, bank, IBAN and BIC/SWIFT. The payment prints below the totals on invoices, quotes, pro forma
+  invoices and orders.
+- **A clear delivery status:** an invoice the SDI places in the customer's tax drawer reads
+  “Delivered (tax drawer)”, with a reminder to let the customer know.
 - **Supplier invoices:** recorded with **Record** (expense account, instalments, VAT accrual date) and
   readable as a tidy PDF, besides the Revenue Agency sheet; a different print template for each document
   type, if you want.
 - **Switching:** bring your archive from Easyfatt, Invoicex or Fatture in Cloud, and download all your data
   whenever you want.
-- **Free plan:** up to 100 documents a year on the desktop app. Plans: [nanus.it/en/pricing](https://nanus.it/en/pricing).
+- **Free plan:** up to 100 documents a year on the desktop app; document PDFs carry a small, faint line at the
+  bottom of the page, “Made with Nanus - nanus.it”, which paid plans do not have. Plans:
+  [nanus.it/en/pricing](https://nanus.it/en/pricing).
 - **Help:** [manuals](https://nanus.it/en/manuals) · [info@nanus.it](mailto:info@nanus.it)
 
 ---
