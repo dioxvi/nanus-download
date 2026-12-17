@@ -124,9 +124,11 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 
 - **Fattura elettronica** verso privati, aziende e Pubblica Amministrazione, con invio e ricezione diretti
   dallo SDI e i controlli fiscali prima dell'invio. Lo stato di consegna è sempre chiaro, anche quando lo SDI
-  mette la fattura nel cassetto fiscale del cliente: «Consegnata (cassetto fiscale)».
+  mette la fattura nel cassetto fiscale del cliente: «Consegnata (cassetto fiscale)». Le fatture alla PA si
+  firmano con la firma remota Aruba, anche più fatture insieme con un solo codice OTP.
 - **Preventivi, ordini, DDT** e fatture che nascono l'una dall'altra, con stampa e invio per email. Gli
-  ordini elettronici NSO delle aziende sanitarie e degli enti pubblici si importano come ordini da fatturare.
+  ordini elettronici NSO delle aziende sanitarie e degli enti pubblici si importano come ordini da fatturare;
+  con più DDT spuntati stampi o mandi per email il giro di consegne.
 - **Clienti e fornitori** con la scheda che si compila da sola dalla partita IVA, persone di riferimento e
   scadenze proprie del singolo cliente.
 - **Magazzino** con giacenze, depositi, varianti, lotti e matricole.
@@ -246,7 +248,9 @@ This repository only hosts the **desktop app installers**.
 - **Bank receipts (RiBa) and direct debits** show where each item stands: to be issued, issued, settled or
   unpaid, with the date. NSO electronic orders from health authorities and public bodies import as sales orders.
 - **A clear delivery status:** an invoice the SDI places in the customer's tax drawer reads
-  “Delivered (tax drawer)”, with a reminder to let the customer know.
+  “Delivered (tax drawer)”, with a reminder to let the customer know. Invoices to public bodies can be signed
+  with Aruba remote signing, several at once with a single OTP code.
+- **Delivery runs:** tick several delivery notes to print the run summary or email it in one go.
 - **Supplier invoices:** recorded with **Record** (expense account, instalments, VAT accrual date) and
   readable as a tidy PDF, besides the Revenue Agency sheet; a different print template for each document
   type, if you want.
