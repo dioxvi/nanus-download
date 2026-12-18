@@ -125,7 +125,10 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 - **Fattura elettronica** verso privati, aziende e Pubblica Amministrazione, con invio e ricezione diretti
   dallo SDI e i controlli fiscali prima dell'invio. Lo stato di consegna è sempre chiaro, anche quando lo SDI
   mette la fattura nel cassetto fiscale del cliente: «Consegnata (cassetto fiscale)». Le fatture alla PA si
-  firmano con la firma remota Aruba, anche più fatture insieme con un solo codice OTP.
+  firmano con la firma remota Aruba, anche più fatture insieme con un solo codice OTP. Se scegli Nanus per
+  inviare e ricevere (cloud), il tuo codice destinatario SDI è **18IE4LL**.
+- **Conservazione a norma gratuita** con il servizio dell'Agenzia delle Entrate: nelle impostazioni i passi per
+  aderire e un promemoria che ogni tre anni ti ricorda di controllare l'adesione.
 - **Preventivi, ordini, DDT** e fatture che nascono l'una dall'altra, con stampa e invio per email. Gli
   ordini elettronici NSO delle aziende sanitarie e degli enti pubblici si importano come ordini da fatturare;
   con più DDT spuntati stampi o mandi per email il giro di consegne.
@@ -247,6 +250,10 @@ This repository only hosts the **desktop app installers**.
   invoices and orders; with a bank receipt (RiBa) the customer's bank appears instead.
 - **Bank receipts (RiBa) and direct debits** show where each item stands: to be issued, issued, settled or
   unpaid, with the date. NSO electronic orders from health authorities and public bodies import as sales orders.
+- **Nanus's SDI code:** if you choose Nanus to send and receive e-invoices (cloud), your SDI recipient code
+  is **18IE4LL**.
+- **Free legal archiving** with the Revenue Agency's service: the settings give the steps to join and a
+  reminder to check your agreement every three years.
 - **A clear delivery status:** an invoice the SDI places in the customer's tax drawer reads
   “Delivered (tax drawer)”, with a reminder to let the customer know. Invoices to public bodies can be signed
   with Aruba remote signing, several at once with a single OTP code.
