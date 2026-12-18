@@ -132,14 +132,16 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 - **Preventivi, ordini, DDT** e fatture che nascono l'una dall'altra, con stampa e invio per email. Gli
   ordini elettronici NSO delle aziende sanitarie e degli enti pubblici si importano come ordini da fatturare,
   con il numero dell'ente e i suoi codici articolo; ogni ente può avere la sua serie di fatture (per esempio FATTPA);
-  con più DDT spuntati stampi o mandi per email il giro di consegne.
+  con più DDT spuntati stampi o mandi per email il giro di consegne, e a fine mese crei in blocco le fatture
+  differite, una per cliente.
 - **Clienti e fornitori** con la scheda che si compila da sola dalla partita IVA, persone di riferimento e
   scadenze proprie del singolo cliente.
 - **Magazzino** con giacenze, depositi, varianti, lotti e matricole.
 - **Scadenze**, incassi, pagamenti, RiBa e SDD con lo stato di ogni effetto (da emettere, emesso, saldato o
   insoluto, con la data); **prima nota** di casse, conti e carte; registri IVA.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
-  leggibili in un PDF ordinato, oltre al foglio dell'Agenzia delle Entrate.
+  leggibili in un PDF ordinato, oltre al foglio dell'Agenzia delle Entrate. Parcelle con ritenuta e fatture con
+  il bollo addebitato arrivano con il totale e il netto da pagare che chiede il fornitore.
 - **Stampe con il tuo modello**: logo, colori e testi, e un modello diverso per ogni tipo di documento, se vuoi.
   Nei documenti da pagare con bonifico le coordinate bancarie complete: intestatario, banca, IBAN e BIC/SWIFT.
   Il pagamento sta sotto i totali in fatture, preventivi, pro forma e ordini; con la RiBa compare la banca
@@ -148,9 +150,9 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 - **Agenti** con la loro area riservata e le provvigioni, più aziende nello stesso programma, **API e webhook**.
 - **Passa a Nanus** da Easyfatt, Invoicex o Fatture in Cloud portando con te l'archivio, e scarica tutti i
   tuoi dati quando vuoi.
-- **Elenchi come un foglio di calcolo**: imponibile accanto al totale, riga dei totali in fondo, selezione
-  delle righe con le caselle, Ctrl e Maiusc, filtro sotto ogni colonna con la tendina per stati e pagamenti,
-  **Stampa** ed **Excel** di ogni elenco.
+- **Elenchi come un foglio di calcolo**: cifre allineate a destra, imponibile accanto al totale, riga dei
+  totali in fondo, selezione delle righe con le caselle, Ctrl e Maiusc, filtro sotto ogni colonna con la
+  tendina per stati e pagamenti, **Stampa** ed **Excel** di ogni elenco.
 - **Indietro che ricorda il percorso**: da ogni pagina torni a quella da cui sei arrivato, come nel browser,
   con l'elenco della sezione accanto.
 - **Menu a tua misura**: una voce diretta per note di credito, parcelle, pro forma e gli altri tipi di
@@ -239,9 +241,9 @@ This repository only hosts the **desktop app installers**.
 - **Your data** stays in a folder on your computer, with a daily backup (last 14 kept).
 - **Fast data entry:** new contacts filled in from the VAT number, and the whole app usable with the
   keyboard alone (Tab between fields and tabs, arrows between lines, Ctrl+S to save, Esc to go back).
-- **Lists like a spreadsheet:** net amount next to the total, a totals row at the bottom, row selection
-  with checkboxes, Ctrl and Shift, a filter under every column, with a dropdown for statuses and
-  payment methods, and **Print** and **Excel** for every list.
+- **Lists like a spreadsheet:** right-aligned figures, net amount next to the total, a totals row at the
+  bottom, row selection with checkboxes, Ctrl and Shift, a filter under every column, with a dropdown for
+  statuses and payment methods, and **Print** and **Excel** for every list.
 - **A Back button that remembers your path:** from any page you return to the one you came from, as in a
   browser, with the section's list next to it.
 - **A menu that fits you:** a direct item for credit notes, professional fee invoices, pro forma and the
@@ -258,10 +260,12 @@ This repository only hosts the **desktop app installers**.
 - **A clear delivery status:** an invoice the SDI places in the customer's tax drawer reads
   “Delivered (tax drawer)”, with a reminder to let the customer know. Invoices to public bodies can be signed
   with Aruba remote signing, several at once with a single OTP code.
-- **Delivery runs:** tick several delivery notes to print the run summary or email it in one go.
+- **Delivery runs:** tick several delivery notes to print the run summary or email it in one go. At month
+  end, deferred invoices are created in bulk, one per customer.
 - **Supplier invoices:** recorded with **Record** (expense account, instalments, VAT accrual date) and
   readable as a tidy PDF, besides the Revenue Agency sheet; a different print template for each document
-  type, if you want.
+  type, if you want. Invoices with withholding tax or stamp duty charged come in with the total and the net
+  to pay the supplier asks for.
 - **Switching:** bring your archive from Easyfatt, Invoicex or Fatture in Cloud, and download all your data
   whenever you want.
 - **Free plan:** up to 100 documents a year on the desktop app; document PDFs carry a small, faint line at the
