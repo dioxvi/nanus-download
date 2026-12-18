@@ -124,7 +124,10 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 
 - **Fattura elettronica** verso privati, aziende e Pubblica Amministrazione, con invio e ricezione diretti
   dallo SDI e i controlli fiscali prima dell'invio. Lo stato di consegna è sempre chiaro, anche quando lo SDI
-  mette la fattura nel cassetto fiscale del cliente: «Consegnata (cassetto fiscale)».
+  mette la fattura nel cassetto fiscale del cliente: «Consegnata (cassetto fiscale)». Se scegli Nanus per
+  inviare e ricevere (cloud), il tuo codice destinatario SDI è **18IE4LL**.
+- **Conservazione a norma gratuita** con il servizio dell'Agenzia delle Entrate: nelle impostazioni i passi per
+  aderire e un promemoria che ogni tre anni ti ricorda di controllare l'adesione.
 - **Preventivi, ordini, DDT** e fatture che nascono l'una dall'altra, con stampa e invio per email.
 - **Clienti e fornitori** con la scheda che si compila da sola dalla partita IVA, persone di riferimento e
   scadenze proprie del singolo cliente.
@@ -239,6 +242,10 @@ This repository only hosts the **desktop app installers**.
 - **Bank transfers from abroad too:** documents payable by bank transfer show the full bank details, with
   account holder, bank, IBAN and BIC/SWIFT. The payment prints below the totals on invoices, quotes, pro forma
   invoices and orders.
+- **Nanus's SDI code:** if you choose Nanus to send and receive e-invoices (cloud), your SDI recipient code
+  is **18IE4LL**.
+- **Free legal archiving** with the Revenue Agency's service: the settings give the steps to join and a
+  reminder to check your agreement every three years.
 - **A clear delivery status:** an invoice the SDI places in the customer's tax drawer reads
   “Delivered (tax drawer)”, with a reminder to let the customer know.
 - **Supplier invoices:** recorded with **Record** (expense account, instalments, VAT accrual date) and
