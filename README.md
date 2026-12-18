@@ -124,26 +124,32 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 
 - **Fattura elettronica** verso privati, aziende e Pubblica Amministrazione, con invio e ricezione diretti
   dallo SDI e i controlli fiscali prima dell'invio. Lo stato di consegna è sempre chiaro, anche quando lo SDI
-  mette la fattura nel cassetto fiscale del cliente: «Consegnata (cassetto fiscale)». Se scegli Nanus per
+  mette la fattura nel cassetto fiscale del cliente: «Consegnata (cassetto fiscale)». Le fatture alla PA si
+  firmano con la firma remota Aruba, anche più fatture insieme con un solo codice OTP. Se scegli Nanus per
   inviare e ricevere (cloud), il tuo codice destinatario SDI è **18IE4LL**.
 - **Conservazione a norma gratuita** con il servizio dell'Agenzia delle Entrate: nelle impostazioni i passi per
   aderire e un promemoria che ogni tre anni ti ricorda di controllare l'adesione.
-- **Preventivi, ordini, DDT** e fatture che nascono l'una dall'altra, con stampa e invio per email.
+- **Preventivi, ordini, DDT** e fatture che nascono l'una dall'altra, con stampa e invio per email. Gli
+  ordini elettronici NSO delle aziende sanitarie e degli enti pubblici si importano come ordini da fatturare;
+  con più DDT spuntati stampi o mandi per email il giro di consegne.
 - **Clienti e fornitori** con la scheda che si compila da sola dalla partita IVA, persone di riferimento e
   scadenze proprie del singolo cliente.
 - **Magazzino** con giacenze, depositi, varianti, lotti e matricole.
-- **Scadenze**, incassi, pagamenti, RiBa e SDD; **prima nota** di casse, conti e carte; registri IVA.
+- **Scadenze**, incassi, pagamenti, RiBa e SDD con lo stato di ogni effetto (da emettere, emesso, saldato o
+  insoluto, con la data); **prima nota** di casse, conti e carte; registri IVA.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
   leggibili in un PDF ordinato, oltre al foglio dell'Agenzia delle Entrate.
 - **Stampe con il tuo modello**: logo, colori e testi, e un modello diverso per ogni tipo di documento, se vuoi.
   Nei documenti da pagare con bonifico le coordinate bancarie complete: intestatario, banca, IBAN e BIC/SWIFT.
-  Il pagamento sta sotto i totali in fatture, preventivi, pro forma e ordini.
+  Il pagamento sta sotto i totali in fatture, preventivi, pro forma e ordini; con la RiBa compare la banca
+  d'appoggio del cliente.
 - **Settori** (centri di costo e di ricavo) e **statistiche** per capire quale ramo dell'attività rende di più.
 - **Agenti** con la loro area riservata e le provvigioni, più aziende nello stesso programma, **API e webhook**.
 - **Passa a Nanus** da Easyfatt, Invoicex o Fatture in Cloud portando con te l'archivio, e scarica tutti i
   tuoi dati quando vuoi.
 - **Elenchi come un foglio di calcolo**: imponibile accanto al totale, riga dei totali in fondo, selezione
-  delle righe con le caselle, Ctrl e Maiusc, filtro sotto ogni colonna con la tendina per stati e pagamenti.
+  delle righe con le caselle, Ctrl e Maiusc, filtro sotto ogni colonna con la tendina per stati e pagamenti,
+  **Stampa** ed **Excel** di ogni elenco.
 - **Indietro che ricorda il percorso**: da ogni pagina torni a quella da cui sei arrivato, come nel browser,
   con l'elenco della sezione accanto.
 - **Menu a tua misura**: una voce diretta per note di credito, parcelle, pro forma e gli altri tipi di
@@ -233,21 +239,25 @@ This repository only hosts the **desktop app installers**.
 - **Fast data entry:** new contacts filled in from the VAT number, and the whole app usable with the
   keyboard alone (Tab between fields and tabs, arrows between lines, Ctrl+S to save, Esc to go back).
 - **Lists like a spreadsheet:** net amount next to the total, a totals row at the bottom, row selection
-  with checkboxes, Ctrl and Shift, and a filter under every column, with a dropdown for statuses and
-  payment methods.
+  with checkboxes, Ctrl and Shift, a filter under every column, with a dropdown for statuses and
+  payment methods, and **Print** and **Excel** for every list.
 - **A Back button that remembers your path:** from any page you return to the one you came from, as in a
   browser, with the section's list next to it.
 - **A menu that fits you:** a direct item for credit notes, professional fee invoices, pro forma and the
   other document types you use most.
 - **Bank transfers from abroad too:** documents payable by bank transfer show the full bank details, with
   account holder, bank, IBAN and BIC/SWIFT. The payment prints below the totals on invoices, quotes, pro forma
-  invoices and orders.
+  invoices and orders; with a bank receipt (RiBa) the customer's bank appears instead.
+- **Bank receipts (RiBa) and direct debits** show where each item stands: to be issued, issued, settled or
+  unpaid, with the date. NSO electronic orders from health authorities and public bodies import as sales orders.
 - **Nanus's SDI code:** if you choose Nanus to send and receive e-invoices (cloud), your SDI recipient code
   is **18IE4LL**.
 - **Free legal archiving** with the Revenue Agency's service: the settings give the steps to join and a
   reminder to check your agreement every three years.
 - **A clear delivery status:** an invoice the SDI places in the customer's tax drawer reads
-  “Delivered (tax drawer)”, with a reminder to let the customer know.
+  “Delivered (tax drawer)”, with a reminder to let the customer know. Invoices to public bodies can be signed
+  with Aruba remote signing, several at once with a single OTP code.
+- **Delivery runs:** tick several delivery notes to print the run summary or email it in one go.
 - **Supplier invoices:** recorded with **Record** (expense account, instalments, VAT accrual date) and
   readable as a tidy PDF, besides the Revenue Agency sheet; a different print template for each document
   type, if you want.
