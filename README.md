@@ -130,7 +130,8 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 - **Conservazione a norma gratuita** con il servizio dell'Agenzia delle Entrate: nelle impostazioni i passi per
   aderire e un promemoria che ogni tre anni ti ricorda di controllare l'adesione.
 - **Preventivi, ordini, DDT** e fatture che nascono l'una dall'altra, con stampa e invio per email. Gli
-  ordini elettronici NSO delle aziende sanitarie e degli enti pubblici si importano come ordini da fatturare;
+  ordini elettronici NSO delle aziende sanitarie e degli enti pubblici si importano come ordini da fatturare,
+  con il numero dell'ente e i suoi codici articolo; ogni ente può avere la sua serie di fatture (per esempio FATTPA);
   con più DDT spuntati stampi o mandi per email il giro di consegne.
 - **Clienti e fornitori** con la scheda che si compila da sola dalla partita IVA, persone di riferimento e
   scadenze proprie del singolo cliente.
@@ -249,7 +250,7 @@ This repository only hosts the **desktop app installers**.
   account holder, bank, IBAN and BIC/SWIFT. The payment prints below the totals on invoices, quotes, pro forma
   invoices and orders; with a bank receipt (RiBa) the customer's bank appears instead.
 - **Bank receipts (RiBa) and direct debits** show where each item stands: to be issued, issued, settled or
-  unpaid, with the date. NSO electronic orders from health authorities and public bodies import as sales orders.
+  unpaid, with the date. NSO electronic orders from health authorities and public bodies import as sales orders, with the body's own order number and item codes, and each body can have its own invoice series (for example FATTPA).
 - **Nanus's SDI code:** if you choose Nanus to send and receive e-invoices (cloud), your SDI recipient code
   is **18IE4LL**.
 - **Free legal archiving** with the Revenue Agency's service: the settings give the steps to join and a
