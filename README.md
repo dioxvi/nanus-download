@@ -133,7 +133,9 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   ordini elettronici NSO delle aziende sanitarie e degli enti pubblici si importano come ordini da fatturare,
   con il numero dell'ente e i suoi codici articolo; ogni ente può avere la sua serie di fatture (per esempio FATTPA);
   con più DDT spuntati stampi o mandi per email il giro di consegne, e a fine mese crei in blocco le fatture
-  differite, una per cliente.
+  differite, una per cliente. Ogni documento si vede in **anteprima PDF** anche prima di salvarlo, e ha
+  quattro **campi tuoi** (per esempio Commessa) che passano da un documento all'altro; sulle righe i campi
+  tuoi sono sei.
 - **Clienti e fornitori** con la scheda che si compila da sola dalla partita IVA, persone di riferimento e
   scadenze proprie del singolo cliente.
 - **Magazzino** con giacenze, depositi, varianti, lotti e matricole.
@@ -262,6 +264,8 @@ This repository only hosts the **desktop app installers**.
   with Aruba remote signing, several at once with a single OTP code.
 - **Delivery runs:** tick several delivery notes to print the run summary or email it in one go. At month
   end, deferred invoices are created in bulk, one per customer.
+- **PDF preview and your own fields:** every document can be previewed as a PDF even before saving, and has
+  four fields of your own (for example Job) that pass from one document to the next; lines have six.
 - **Supplier invoices:** recorded with **Record** (expense account, instalments, VAT accrual date) and
   readable as a tidy PDF, besides the Revenue Agency sheet; a different print template for each document
   type, if you want. Invoices with withholding tax or stamp duty charged come in with the total and the net
