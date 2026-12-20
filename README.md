@@ -141,7 +141,12 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   scadenze proprie del singolo cliente.
 - **Magazzino** con giacenze, depositi, varianti, lotti e matricole.
 - **Scadenze**, incassi, pagamenti, RiBa e SDD con lo stato di ogni effetto (da emettere, emesso, saldato o
-  insoluto, con la data); **prima nota** di casse, conti e carte; registri IVA.
+  insoluto, con la data); **prima nota** di casse, conti e carte; bonifici ai fornitori in un file per la banca.
+- **Contabilità** ricavata dai documenti: registri e liquidazioni IVA con il file della comunicazione
+  trimestrale, partita doppia con piano dei conti, giornale, mastrini e bilancio, ratei, risconti e chiusura
+  dell'anno. È a uso interno: libri obbligatori e dichiarazioni restano al commercialista.
+- **Documenti più veloci**: subtotali e righe in percentuale, margine e disponibilità per riga, invio con
+  WhatsApp, foto degli articoli con catalogo e preventivo illustrati, modifica di più schede insieme.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
   leggibili in un PDF ordinato, oltre al foglio dell'Agenzia delle Entrate. Parcelle con ritenuta e fatture con
   il bollo addebitato arrivano con il totale e il netto da pagare che chiede il fornitore.
@@ -266,6 +271,11 @@ This repository only hosts the **desktop app installers**.
 - **Delivery runs:** tick several delivery notes to print the run summary or email it in one go, and write
   the transport start once for all of them (a new delivery note suggests the date and time of issue). At
   month end, deferred invoices are created in bulk, one per customer.
+- **Accounting from your documents:** VAT registers and settlements with the quarterly communication file,
+  double entry with chart of accounts, journal, ledgers and balance sheet, accruals, deferrals and year-end
+  closing, for internal use. Supplier bank transfers in one file for the bank.
+- **Faster documents:** subtotals and percentage lines, margin and availability per line, sending by
+  WhatsApp, product photos with an illustrated catalogue and quote, editing several records together.
 - **PDF preview and your own fields:** every document can be previewed as a PDF even before saving, and has
   four fields of your own (for example Job) that pass from one document to the next; lines have six.
 - **Supplier invoices:** recorded with **Record** (expense account, instalments, VAT accrual date) and
