@@ -146,9 +146,10 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   trimestrale, partita doppia con piano dei conti, giornale, mastrini e bilancio, ratei, risconti e chiusura
   dell'anno. È a uso interno: libri obbligatori e dichiarazioni restano al commercialista.
 - **Documenti più veloci**: subtotali e righe in percentuale, margine e disponibilità per riga, invio con
-  WhatsApp, foto degli articoli con catalogo e preventivo illustrati, modifica di più schede insieme. Con
-  l'app collegata a Nanus Cloud, su WhatsApp il PDF può viaggiare come collegamento nel messaggio, senza
-  allegare nulla; nel PDF della fattura ogni ritenuta ha il suo nome e la sua aliquota.
+  WhatsApp, foto degli articoli con catalogo e preventivo illustrati, modifica di più schede insieme. Su
+  Windows «Apri WhatsApp con il PDF» apre la chat del cliente nell'app WhatsApp con il PDF già allegato:
+  controlli e premi Invio. Con l'app collegata a Nanus Cloud il PDF può anche viaggiare come collegamento
+  nel messaggio; nel PDF della fattura ogni ritenuta ha il suo nome e la sua aliquota.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
   leggibili in un PDF ordinato, oltre al foglio dell'Agenzia delle Entrate. Parcelle con ritenuta e fatture con
   il bollo addebitato arrivano con il totale e il netto da pagare che chiede il fornitore.
@@ -277,9 +278,10 @@ This repository only hosts the **desktop app installers**.
   double entry with chart of accounts, journal, ledgers and balance sheet, accruals, deferrals and year-end
   closing, for internal use. Supplier bank transfers in one file for the bank.
 - **Faster documents:** subtotals and percentage lines, margin and availability per line, sending by
-  WhatsApp, product photos with an illustrated catalogue and quote, editing several records together. With
-  the app connected to Nanus Cloud, on WhatsApp the PDF can travel as a link in the message, with nothing to
-  attach; in the invoice PDF every withholding has its own name and rate.
+  WhatsApp, product photos with an illustrated catalogue and quote, editing several records together. On
+  Windows “Open WhatsApp with the PDF” opens the customer's chat in the WhatsApp app with the PDF already
+  attached: check it and press Enter. With the app connected to Nanus Cloud the PDF can also travel as a
+  link in the message; in the invoice PDF every withholding has its own name and rate.
 - **PDF preview and your own fields:** every document can be previewed as a PDF even before saving, and has
   four fields of your own (for example Job) that pass from one document to the next; lines have six.
 - **Supplier invoices:** recorded with **Record** (expense account, instalments, VAT accrual date) and
