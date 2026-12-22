@@ -156,6 +156,9 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   causale si sceglie tra le più comuni (omaggio, conto vendita, tentata vendita…) e il luogo di partenza
   si stampa quando la merce esce da un deposito con un altro indirizzo. Sul computer le voci di «Altro»
   sono pulsanti già in vista.
+- **DDT da correggere e con i prezzi** (3.18.0): il DDT emesso si modifica finché non è in una fattura, con lo
+  stesso numero e il magazzino che si aggiorna da solo; nelle righe vedi l'ultimo prezzo fatto a quel cliente,
+  e i prezzi si stampano su tutti i DDT, solo per certi clienti o una volta sola.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
   leggibili in un PDF ordinato, oltre al foglio dell'Agenzia delle Entrate. Parcelle con ritenuta e fatture con
   il bollo addebitato arrivano con il totale e il netto da pagare che chiede il fornitore.
@@ -212,7 +215,9 @@ Novità di ogni versione: [nanus.it/novita](https://nanus.it/novita)
 - Ogni giorno Nanus fa da solo una copia dei dati e conserva le ultime 14: le ripristini da
   Impostazioni → Importazione e backup → Backup e ripristino.
 - Con un piano a pagamento l'app desktop può anche lavorare **collegata al cloud**, con gli stessi dati che vedi
-  nel browser.
+  nel browser. **Se internet manca continui a lavorare** (3.18.0) con la copia tenuta sul computer: al ritorno
+  della connessione Nanus manda tutto al cloud, dà i numeri definitivi e ti mostra che cosa è cambiato. Se devi
+  stampare e consegnare anche in quei momenti, attivi una numerazione propria del computer, come 1/PC1.
 
 ## Piani
 
@@ -294,6 +299,13 @@ This repository only hosts the **desktop app installers**.
   items, the reason is picked among the most common ones (free gift, sale or return, van sale…) and the
   place of departure is printed when goods leave from a warehouse with a different address. On a computer
   the entries of “More” are buttons already in view.
+- **Delivery notes you can correct, with prices** (3.18.0): an issued delivery note can be edited until it is
+  invoiced, keeping its number while stock updates on its own; lines show the last price you gave that
+  customer, and prices can be printed on every delivery note, only for some customers or just once.
+- **Keeps working when the internet goes down** (3.18.0): the desktop app connected to the cloud (paid plans)
+  carries on with the copy on the computer; when the connection is back it sends everything to the cloud,
+  assigns the final numbers and shows you what changed. If you need to print and deliver in the meantime, turn
+  on the computer's own numbering, such as 1/PC1.
 - **PDF preview and your own fields:** every document can be previewed as a PDF even before saving, and has
   four fields of your own (for example Job) that pass from one document to the next; lines have six.
 - **Supplier invoices:** recorded with **Record** (expense account, instalments, VAT accrual date) and
