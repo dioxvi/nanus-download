@@ -150,6 +150,12 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   Windows «Apri WhatsApp con il PDF» apre la chat del cliente nell'app WhatsApp con il PDF già allegato:
   controlli e premi Invio. Con l'app collegata a Nanus Cloud il PDF può anche viaggiare come collegamento
   nel messaggio; nel PDF della fattura ogni ritenuta ha il suo nome e la sua aliquota.
+- **Estratto conto e trasporto** (3.17.0): dalla scheda del cliente crei l'estratto conto in PDF, con
+  documenti, incassi e saldo, e lo mandi con email o WhatsApp scegliendo quali voci mostrare. Nei DDT e
+  nelle fatture accompagnatorie colli, peso lordo e peso netto si propongono da soli dagli articoli, la
+  causale si sceglie tra le più comuni (omaggio, conto vendita, tentata vendita…) e il luogo di partenza
+  si stampa quando la merce esce da un deposito con un altro indirizzo. Sul computer le voci di «Altro»
+  sono pulsanti già in vista.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
   leggibili in un PDF ordinato, oltre al foglio dell'Agenzia delle Entrate. Parcelle con ritenuta e fatture con
   il bollo addebitato arrivano con il totale e il netto da pagare che chiede il fornitore.
@@ -282,6 +288,12 @@ This repository only hosts the **desktop app installers**.
   Windows “Open WhatsApp with the PDF” opens the customer's chat in the WhatsApp app with the PDF already
   attached: check it and press Enter. With the app connected to Nanus Cloud the PDF can also travel as a
   link in the message; in the invoice PDF every withholding has its own name and rate.
+- **Statement of account and transport** (3.17.0): from the customer record you create the statement as
+  a PDF, with documents, payments and balance, and send it by email or WhatsApp choosing which entries to
+  show. On delivery notes and accompanying invoices packages, gross and net weight are suggested from the
+  items, the reason is picked among the most common ones (free gift, sale or return, van sale…) and the
+  place of departure is printed when goods leave from a warehouse with a different address. On a computer
+  the entries of “More” are buttons already in view.
 - **PDF preview and your own fields:** every document can be previewed as a PDF even before saving, and has
   four fields of your own (for example Job) that pass from one document to the next; lines have six.
 - **Supplier invoices:** recorded with **Record** (expense account, instalments, VAT accrual date) and
