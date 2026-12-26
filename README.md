@@ -161,7 +161,8 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   e i prezzi si stampano su tutti i DDT, solo per certi clienti o una volta sola.
 - **Banca dall'elenco, ricevute SDI e commercialista** (3.19.0): la banca del cliente si sceglie da un elenco e
   l'ABI si compila da solo; le fatture XML importate con le ricevute dello SDI mostrano l'esito vero; con Nanus
-  Cloud inviti il commercialista con un ruolo suo, che non occupa le connessioni del piano.
+  Cloud inviti il commercialista con un ruolo suo, che non occupa le connessioni del piano. Dall'elenco degli
+  articoli stampi le etichette solo di quelli spuntati.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
   leggibili in un PDF ordinato, oltre al foglio dell'Agenzia delle Entrate. Parcelle con ritenuta e fatture con
   il bollo addebitato arrivano con il totale e il netto da pagare che chiede il fornitore.
@@ -311,7 +312,8 @@ This repository only hosts the **desktop app installers**.
   customer, and prices can be printed on every delivery note, only for some customers or just once.
 - **Banks from a list, SDI receipts and accountant** (3.19.0): pick the customer's bank from a list and the ABI
   code fills in by itself; XML invoices imported with their SDI receipts show the real outcome; with Nanus Cloud
-  you invite your accountant with a role of their own, which takes up no connection of your plan.
+  you invite your accountant with a role of their own, which takes up no connection of your plan. From the item
+  list you print labels for the ticked items only.
 - **Keeps working when the internet goes down** (3.18.0): the desktop app connected to the cloud (paid plans)
   carries on with the copy on the computer; when the connection is back it sends everything to the cloud,
   assigns the final numbers and shows you what changed. If you need to print and deliver in the meantime, turn
