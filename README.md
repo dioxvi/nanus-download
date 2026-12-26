@@ -159,6 +159,9 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 - **DDT da correggere e con i prezzi** (3.18.0): il DDT emesso si modifica finché non è in una fattura, con lo
   stesso numero e il magazzino che si aggiorna da solo; nelle righe vedi l'ultimo prezzo fatto a quel cliente,
   e i prezzi si stampano su tutti i DDT, solo per certi clienti o una volta sola.
+- **Banca dall'elenco, ricevute SDI e commercialista** (3.19.0): la banca del cliente si sceglie da un elenco e
+  l'ABI si compila da solo; le fatture XML importate con le ricevute dello SDI mostrano l'esito vero; con Nanus
+  Cloud inviti il commercialista con un ruolo suo, che non occupa le connessioni del piano.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
   leggibili in un PDF ordinato, oltre al foglio dell'Agenzia delle Entrate. Parcelle con ritenuta e fatture con
   il bollo addebitato arrivano con il totale e il netto da pagare che chiede il fornitore.
@@ -218,6 +221,10 @@ Novità di ogni versione: [nanus.it/novita](https://nanus.it/novita)
   nel browser. **Se internet manca continui a lavorare** (3.18.0) con la copia tenuta sul computer: al ritorno
   della connessione Nanus manda tutto al cloud, dà i numeri definitivi e ti mostra che cosa è cambiato. Se devi
   stampare e consegnare anche in quei momenti, attivi una numerazione propria del computer, come 1/PC1.
+- Se l'app non è collegata al cloud, dalla 3.19.0 ti chiede una volta se vuoi partecipare al **conteggio anonimo**
+  delle app in uso. È facoltativo e solo a fini statistici: senza il tuo sì non parte niente; con il sì, una volta
+  al giorno e se c'è internet, manda solo la versione di Nanus e il sistema operativo. Cambi idea quando vuoi in
+  Impostazioni → Utenti e accesso → Desktop e rete.
 
 ## Piani
 
@@ -302,10 +309,17 @@ This repository only hosts the **desktop app installers**.
 - **Delivery notes you can correct, with prices** (3.18.0): an issued delivery note can be edited until it is
   invoiced, keeping its number while stock updates on its own; lines show the last price you gave that
   customer, and prices can be printed on every delivery note, only for some customers or just once.
+- **Banks from a list, SDI receipts and accountant** (3.19.0): pick the customer's bank from a list and the ABI
+  code fills in by itself; XML invoices imported with their SDI receipts show the real outcome; with Nanus Cloud
+  you invite your accountant with a role of their own, which takes up no connection of your plan.
 - **Keeps working when the internet goes down** (3.18.0): the desktop app connected to the cloud (paid plans)
   carries on with the copy on the computer; when the connection is back it sends everything to the cloud,
   assigns the final numbers and shows you what changed. If you need to print and deliver in the meantime, turn
   on the computer's own numbering, such as 1/PC1.
+- **Anonymous count, only if you say yes** (3.19.0): an app that is not connected to the cloud asks once whether
+  you want to take part in the anonymous count of apps in use. It is optional and for statistics only: once a
+  day, if there is internet, it sends just the Nanus version and the operating system. Nothing is sent without
+  your consent and you can change your mind in the settings.
 - **PDF preview and your own fields:** every document can be previewed as a PDF even before saving, and has
   four fields of your own (for example Job) that pass from one document to the next; lines have six.
 - **Supplier invoices:** recorded with **Record** (expense account, instalments, VAT accrual date) and
