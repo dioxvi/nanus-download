@@ -163,6 +163,13 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   l'ABI si compila da solo; le fatture XML importate con le ricevute dello SDI mostrano l'esito vero; con Nanus
   Cloud inviti il commercialista con un ruolo suo, che non occupa le connessioni del piano. Dall'elenco degli
   articoli stampi le etichette solo di quelli spuntati.
+- **Banco con buoni e gift card, macchine dei clienti, calcoli nei campi** (3.20.0): al banco fai lo sconto sul
+  totale, dividi il pagamento tra contanti e carta, vendi una gift card con il suo codice e la fai spendere anche
+  in più volte. Nella scheda del cliente tieni macchine e impianti con matricola e garanzia, li scegli nel
+  rapporto d'intervento e ne vedi lo storico. In quantità e prezzi scrivi «12*3,5» e resta il risultato. La
+  campanella avvisa dei lotti in scadenza e dal DDT o dalla fattura stampi le etichette della merce.
+- **Backup dove vuoi tu** (3.20.0): «Scarica il backup» apre «Salva con nome», così scegli cartella e nome del
+  file. Con l'app collegata al cloud puoi far salvare da sola, ogni giorno, una copia nella cartella che scegli.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
   leggibili in un PDF ordinato, oltre al foglio dell'Agenzia delle Entrate. Parcelle con ritenuta e fatture con
   il bollo addebitato arrivano con il totale e il netto da pagare che chiede il fornitore.
@@ -314,6 +321,14 @@ This repository only hosts the **desktop app installers**.
   code fills in by itself; XML invoices imported with their SDI receipts show the real outcome; with Nanus Cloud
   you invite your accountant with a role of their own, which takes up no connection of your plan. From the item
   list you print labels for the ticked items only.
+- **Counter with vouchers and gift cards, customers' machines, calculations in fields** (3.20.0): at the counter
+  you give a discount on the total, split the payment between cash and card, sell a gift card with its own code
+  and let it be spent in several goes. The customer record keeps machines and systems with serial number and
+  warranty; you pick them in the service report and see their history. In quantities and prices type "12*3.5"
+  and the result stays. The bell warns about batches close to expiry, and labels print from a delivery note or
+  an invoice.
+- **Backup where you want it** (3.20.0): "Download backup" opens "Save as", so you choose folder and file name.
+  With the app connected to the cloud, a copy can be saved by itself every day in the folder you choose.
 - **Keeps working when the internet goes down** (3.18.0): the desktop app connected to the cloud (paid plans)
   carries on with the copy on the computer; when the connection is back it sends everything to the cloud,
   assigns the final numbers and shows you what changed. If you need to print and deliver in the meantime, turn
