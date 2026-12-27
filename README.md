@@ -170,6 +170,9 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   campanella avvisa dei lotti in scadenza e dal DDT o dalla fattura stampi le etichette della merce.
 - **Backup dove vuoi tu** (3.20.0): «Scarica il backup» apre «Salva con nome», così scegli cartella e nome del
   file. Con l'app collegata al cloud puoi far salvare da sola, ogni giorno, una copia nella cartella che scegli.
+- **I numeri di sempre anche senza internet** (3.22.0): se DDT e fatture li emetti solo da quel computer, con
+  l'app collegata al cloud scegli «Continua con i numeri di sempre»: quando la connessione manca i documenti
+  proseguono il progressivo normale, con numeri definitivi, e li stampi subito.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
   leggibili in un PDF ordinato, oltre al foglio dell'Agenzia delle Entrate. Parcelle con ritenuta e fatture con
   il bollo addebitato arrivano con il totale e il netto da pagare che chiede il fornitore.
@@ -329,6 +332,9 @@ This repository only hosts the **desktop app installers**.
   an invoice.
 - **Backup where you want it** (3.20.0): "Download backup" opens "Save as", so you choose folder and file name.
   With the app connected to the cloud, a copy can be saved by itself every day in the folder you choose.
+- **The usual numbers even without internet** (3.22.0): if you issue delivery notes and invoices only from
+  that computer, with the app connected to the cloud choose "Carry on with the usual numbers": when the
+  connection is down documents carry on the normal sequence, with final numbers, and you print them right away.
 - **Keeps working when the internet goes down** (3.18.0): the desktop app connected to the cloud (paid plans)
   carries on with the copy on the computer; when the connection is back it sends everything to the cloud,
   assigns the final numbers and shows you what changed. If you need to print and deliver in the meantime, turn
