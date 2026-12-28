@@ -173,6 +173,9 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 - **I numeri di sempre anche senza internet** (3.22.0): se DDT e fatture li emetti solo da quel computer, con
   l'app collegata al cloud scegli «Continua con i numeri di sempre»: quando la connessione manca i documenti
   proseguono il progressivo normale, con numeri definitivi, e li stampi subito.
+- **Autofatture più chiare, elenchi più veloci** (3.22.0): la scheda dell'autofattura mostra i dati del file e la
+  fattura collegata; quelle che tornano dallo SDI vanno da sole tra le autofatture, senza registrarle due volte.
+  Negli elenchi elimini più righe insieme, con conferma, e il nome del cliente o del fornitore apre la sua scheda.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
   leggibili in un PDF ordinato, oltre al foglio dell'Agenzia delle Entrate. Parcelle con ritenuta e fatture con
   il bollo addebitato arrivano con il totale e il netto da pagare che chiede il fornitore.
@@ -335,6 +338,9 @@ This repository only hosts the **desktop app installers**.
 - **The usual numbers even without internet** (3.22.0): if you issue delivery notes and invoices only from
   that computer, with the app connected to the cloud choose "Carry on with the usual numbers": when the
   connection is down documents carry on the normal sequence, with final numbers, and you print them right away.
+- **Clearer self-invoices, quicker lists** (3.22.0): the self-invoice page shows the file's data and the linked
+  invoice; those coming back from the SDI go by themselves among self-invoices, without being recorded twice.
+  In lists you delete several rows at once, with a confirmation, and the customer or supplier name opens its record.
 - **Keeps working when the internet goes down** (3.18.0): the desktop app connected to the cloud (paid plans)
   carries on with the copy on the computer; when the connection is back it sends everything to the cloud,
   assigns the final numbers and shows you what changed. If you need to print and deliver in the meantime, turn
