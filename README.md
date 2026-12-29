@@ -179,6 +179,8 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 - **Righe da riordinare e FatturaPA 1.5** (3.23.0): in preventivi, ordini, DDT, fatture e acquisti trascini le
   righe con il mouse o con il dito, oppure premi Alt con la freccia su o giù. Le fatture elettroniche seguono le
   nuove specifiche FatturaPA 1.5, con il regime RF21 degli enti del Terzo settore.
+- **Un anno in un clic** (3.23.0): accanto alla ricerca degli elenchi scegli Tutto, l'anno in corso, quello prima
+  o un altro anno in cui hai documenti, e vedi subito che cosa hai venduto o comprato, con i totali.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
   leggibili in un PDF ordinato, oltre al foglio dell'Agenzia delle Entrate. Parcelle con ritenuta e fatture con
   il bollo addebitato arrivano con il totale e il netto da pagare che chiede il fornitore.
@@ -347,6 +349,8 @@ This repository only hosts the **desktop app installers**.
 - **Lines you can reorder and FatturaPA 1.5** (3.23.0): in quotes, orders, delivery notes, invoices and
   purchases you drag lines with the mouse or your finger, or press Alt with the up or down arrow. E-invoices
   follow the new FatturaPA 1.5 specifications, including the RF21 regime for third-sector bodies.
+- **One year in one click** (3.23.0): next to the search of every dated list you choose All, the current year, the
+  previous one or any other year with documents, and see at once what you sold or bought, with the totals.
 - **Keeps working when the internet goes down** (3.18.0): the desktop app connected to the cloud (paid plans)
   carries on with the copy on the computer; when the connection is back it sends everything to the cloud,
   assigns the final numbers and shows you what changed. If you need to print and deliver in the meantime, turn
