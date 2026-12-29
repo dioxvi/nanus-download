@@ -179,6 +179,8 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 - **Righe da riordinare e FatturaPA 1.5** (3.23.0): in preventivi, ordini, DDT, fatture e acquisti trascini le
   righe con il mouse o con il dito, oppure premi Alt con la freccia su o giù. Le fatture elettroniche seguono le
   nuove specifiche FatturaPA 1.5, con il regime RF21 degli enti del Terzo settore.
+- **PDF e file salvati nell'app desktop** (3.24.0): anteprime e PDF scaricati si aprono dentro Nanus, con la cartella
+  in vista e il pulsante per aprirla. Nelle impostazioni scegli una cartella fissa o «Chiedi ogni volta».
 - **Statistiche ridisegnate** (3.24.0): scegli l'anno con un clic, premi un indicatore e grafico e tabella lo
   seguono; un clic su un mese, un cliente o un articolo apre il suo dettaglio.
 - **Duplica dagli elenchi** (3.24.0): scegli un preventivo, un ordine, un DDT, una fattura o un articolo e ne apri
@@ -359,6 +361,8 @@ This repository only hosts the **desktop app installers**.
 - **Lines you can reorder and FatturaPA 1.5** (3.23.0): in quotes, orders, delivery notes, invoices and
   purchases you drag lines with the mouse or your finger, or press Alt with the up or down arrow. E-invoices
   follow the new FatturaPA 1.5 specifications, including the RF21 regime for third-sector bodies.
+- **PDFs and files saved by the desktop app** (3.24.0): previews and downloaded PDFs open inside Nanus, with the
+  folder in view and a button to open it. In the settings you choose a fixed folder or “Ask every time”.
 - **Redesigned statistics** (3.24.0): pick the year in one click, press a figure and the chart and table follow
   it; one click on a month, a customer or an item opens its detail.
 - **Duplicate from the lists** (3.24.0): pick a quote, order, delivery note, invoice or product and open its copy,
