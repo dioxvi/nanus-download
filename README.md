@@ -179,6 +179,18 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 - **Righe da riordinare e FatturaPA 1.5** (3.23.0): in preventivi, ordini, DDT, fatture e acquisti trascini le
   righe con il mouse o con il dito, oppure premi Alt con la freccia su o giù. Le fatture elettroniche seguono le
   nuove specifiche FatturaPA 1.5, con il regime RF21 degli enti del Terzo settore.
+- **PDF e file salvati nell'app desktop** (3.24.0): anteprime e PDF scaricati si aprono dentro Nanus, con la cartella
+  in vista e il pulsante per aprirla. Nelle impostazioni scegli una cartella fissa o «Chiedi ogni volta».
+- **Statistiche ridisegnate** (3.24.0): scegli l'anno con un clic, premi un indicatore e grafico e tabella lo
+  seguono; un clic su un mese, un cliente o un articolo apre il suo dettaglio.
+- **Duplica dagli elenchi** (3.24.0): scegli un preventivo, un ordine, un DDT, una fattura o un articolo e ne apri
+  la copia, pronta da salvare. Nazione e provincia si scelgono scrivendo le iniziali.
+- **Dal magazzino al documento** (3.24.0): nei movimenti apri con un clic la fattura, il DDT, l'acquisto, l'arrivo
+  o la vendita che ha mosso la merce.
+- **Fatture d'acquisto complete** (3.24.0): quelle importate da un altro programma con i soli importi prendono voci e
+  ritenuta dal loro file XML.
+- **L'agente si legge dalla fattura** (3.24.0): l'agente vede i documenti con il suo nome e su quelli matura la
+  provvigione, anche se il cliente non è suo. Se lo togli da una fattura, quella non la vede e non conta.
 - **Un anno in un clic** (3.23.0): accanto alla ricerca degli elenchi scegli Tutto, l'anno in corso, quello prima
   o un altro anno in cui hai documenti, e vedi subito che cosa hai venduto o comprato, con i totali.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
@@ -349,6 +361,18 @@ This repository only hosts the **desktop app installers**.
 - **Lines you can reorder and FatturaPA 1.5** (3.23.0): in quotes, orders, delivery notes, invoices and
   purchases you drag lines with the mouse or your finger, or press Alt with the up or down arrow. E-invoices
   follow the new FatturaPA 1.5 specifications, including the RF21 regime for third-sector bodies.
+- **PDFs and files saved by the desktop app** (3.24.0): previews and downloaded PDFs open inside Nanus, with the
+  folder in view and a button to open it. In the settings you choose a fixed folder or “Ask every time”.
+- **Redesigned statistics** (3.24.0): pick the year in one click, press a figure and the chart and table follow
+  it; one click on a month, a customer or an item opens its detail.
+- **Duplicate from the lists** (3.24.0): pick a quote, order, delivery note, invoice or product and open its copy,
+  ready to save. Country and province are picked by typing the first letters.
+- **From inventory to the document** (3.24.0): in the movements, one click opens the invoice, delivery note, purchase,
+  goods receipt or sale that moved the goods.
+- **Complete purchase invoices** (3.24.0): those imported from another program with amounts only get their lines and
+  withholding tax from their XML file.
+- **The agent comes from the invoice** (3.24.0): agents see the documents that name them and earn commission on
+  those, even if the customer is not theirs. Remove them from an invoice and they neither see it nor earn on it.
 - **One year in one click** (3.23.0): next to the search of every dated list you choose All, the current year, the
   previous one or any other year with documents, and see at once what you sold or bought, with the totals.
 - **Keeps working when the internet goes down** (3.18.0): the desktop app connected to the cloud (paid plans)
