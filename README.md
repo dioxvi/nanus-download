@@ -181,6 +181,10 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   nuove specifiche FatturaPA 1.5, con il regime RF21 degli enti del Terzo settore.
 - **Statistiche ridisegnate** (3.24.0): scegli l'anno con un clic, premi un indicatore e grafico e tabella lo
   seguono; un clic su un mese, un cliente o un articolo apre il suo dettaglio.
+- **Duplica dagli elenchi** (3.24.0): scegli un preventivo, un ordine, un DDT, una fattura o un articolo e ne apri
+  la copia, pronta da salvare. Nazione e provincia si scelgono scrivendo le iniziali.
+- **Fatture d'acquisto complete** (3.24.0): quelle importate da un altro programma con i soli importi prendono voci e
+  ritenuta dal loro file XML.
 - **L'agente si legge dalla fattura** (3.24.0): l'agente vede i documenti con il suo nome e su quelli matura la
   provvigione, anche se il cliente non è suo. Se lo togli da una fattura, quella non la vede e non conta.
 - **Un anno in un clic** (3.23.0): accanto alla ricerca degli elenchi scegli Tutto, l'anno in corso, quello prima
@@ -355,6 +359,10 @@ This repository only hosts the **desktop app installers**.
   follow the new FatturaPA 1.5 specifications, including the RF21 regime for third-sector bodies.
 - **Redesigned statistics** (3.24.0): pick the year in one click, press a figure and the chart and table follow
   it; one click on a month, a customer or an item opens its detail.
+- **Duplicate from the lists** (3.24.0): pick a quote, order, delivery note, invoice or product and open its copy,
+  ready to save. Country and province are picked by typing the first letters.
+- **Complete purchase invoices** (3.24.0): those imported from another program with amounts only get their lines and
+  withholding tax from their XML file.
 - **The agent comes from the invoice** (3.24.0): agents see the documents that name them and earn commission on
   those, even if the customer is not theirs. Remove them from an invoice and they neither see it nor earn on it.
 - **One year in one click** (3.23.0): next to the search of every dated list you choose All, the current year, the
