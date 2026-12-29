@@ -179,6 +179,10 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
 - **Righe da riordinare e FatturaPA 1.5** (3.23.0): in preventivi, ordini, DDT, fatture e acquisti trascini le
   righe con il mouse o con il dito, oppure premi Alt con la freccia su o giù. Le fatture elettroniche seguono le
   nuove specifiche FatturaPA 1.5, con il regime RF21 degli enti del Terzo settore.
+- **Statistiche ridisegnate** (3.24.0): scegli l'anno con un clic, premi un indicatore e grafico e tabella lo
+  seguono; un clic su un mese, un cliente o un articolo apre il suo dettaglio.
+- **L'agente si legge dalla fattura** (3.24.0): l'agente vede i documenti con il suo nome e su quelli matura la
+  provvigione, anche se il cliente non è suo. Se lo togli da una fattura, quella non la vede e non conta.
 - **Un anno in un clic** (3.23.0): accanto alla ricerca degli elenchi scegli Tutto, l'anno in corso, quello prima
   o un altro anno in cui hai documenti, e vedi subito che cosa hai venduto o comprato, con i totali.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
@@ -349,6 +353,10 @@ This repository only hosts the **desktop app installers**.
 - **Lines you can reorder and FatturaPA 1.5** (3.23.0): in quotes, orders, delivery notes, invoices and
   purchases you drag lines with the mouse or your finger, or press Alt with the up or down arrow. E-invoices
   follow the new FatturaPA 1.5 specifications, including the RF21 regime for third-sector bodies.
+- **Redesigned statistics** (3.24.0): pick the year in one click, press a figure and the chart and table follow
+  it; one click on a month, a customer or an item opens its detail.
+- **The agent comes from the invoice** (3.24.0): agents see the documents that name them and earn commission on
+  those, even if the customer is not theirs. Remove them from an invoice and they neither see it nor earn on it.
 - **One year in one click** (3.23.0): next to the search of every dated list you choose All, the current year, the
   previous one or any other year with documents, and see at once what you sold or bought, with the totals.
 - **Keeps working when the internet goes down** (3.18.0): the desktop app connected to the cloud (paid plans)
