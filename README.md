@@ -183,6 +183,8 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   seguono; un clic su un mese, un cliente o un articolo apre il suo dettaglio.
 - **Duplica dagli elenchi** (3.24.0): scegli un preventivo, un ordine, un DDT, una fattura o un articolo e ne apri
   la copia, pronta da salvare. Nazione e provincia si scelgono scrivendo le iniziali.
+- **Dal magazzino al documento** (3.24.0): nei movimenti apri con un clic la fattura, il DDT, l'acquisto, l'arrivo
+  o la vendita che ha mosso la merce.
 - **Fatture d'acquisto complete** (3.24.0): quelle importate da un altro programma con i soli importi prendono voci e
   ritenuta dal loro file XML.
 - **L'agente si legge dalla fattura** (3.24.0): l'agente vede i documenti con il suo nome e su quelli matura la
@@ -361,6 +363,8 @@ This repository only hosts the **desktop app installers**.
   it; one click on a month, a customer or an item opens its detail.
 - **Duplicate from the lists** (3.24.0): pick a quote, order, delivery note, invoice or product and open its copy,
   ready to save. Country and province are picked by typing the first letters.
+- **From inventory to the document** (3.24.0): in the movements, one click opens the invoice, delivery note, purchase,
+  goods receipt or sale that moved the goods.
 - **Complete purchase invoices** (3.24.0): those imported from another program with amounts only get their lines and
   withholding tax from their XML file.
 - **The agent comes from the invoice** (3.24.0): agents see the documents that name them and earn commission on
