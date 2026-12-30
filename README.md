@@ -191,6 +191,11 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   ritenuta dal loro file XML.
 - **L'agente si legge dalla fattura** (3.24.0): l'agente vede i documenti con il suo nome e su quelli matura la
   provvigione, anche se il cliente non è suo. Se lo togli da una fattura, quella non la vede e non conta.
+- **Cloud, computer o rete dell'ufficio dal primo avvio** (3.25.0): appena aperta, l'app desktop chiede se usarla
+  collegata al tuo account cloud, con i dati su questo computer o collegata a un altro computer dell'ufficio
+  (rete locale, anche senza internet). La scelta si cambia quando vuoi dalle impostazioni.
+- **Email di accesso che cambi da solo** (3.25.0): in Impostazioni → Utenti e accesso scrivi il nuovo indirizzo e
+  lo confermi dal collegamento che riceve; con l'app di autenticazione attiva serve anche il suo codice.
 - **Un anno in un clic** (3.23.0): accanto alla ricerca degli elenchi scegli Tutto, l'anno in corso, quello prima
   o un altro anno in cui hai documenti, e vedi subito che cosa hai venduto o comprato, con i totali.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
@@ -373,6 +378,11 @@ This repository only hosts the **desktop app installers**.
   withholding tax from their XML file.
 - **The agent comes from the invoice** (3.24.0): agents see the documents that name them and earn commission on
   those, even if the customer is not theirs. Remove them from an invoice and they neither see it nor earn on it.
+- **Cloud, computer or office network from the first launch** (3.25.0): as soon as it opens, the desktop app asks
+  whether to use it connected to your cloud account, with the data on this computer or connected to another
+  computer in the office (local network, even without the internet). You can change the choice in the settings.
+- **A sign-in email you change yourself** (3.25.0): in Settings → Users and sign-in you enter the new address and
+  confirm it from the link it receives; with an authenticator app on, its code is needed too.
 - **One year in one click** (3.23.0): next to the search of every dated list you choose All, the current year, the
   previous one or any other year with documents, and see at once what you sold or bought, with the totals.
 - **Keeps working when the internet goes down** (3.18.0): the desktop app connected to the cloud (paid plans)
