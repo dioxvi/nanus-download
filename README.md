@@ -196,6 +196,10 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   (rete locale, anche senza internet). La scelta si cambia quando vuoi dalle impostazioni.
 - **Email di accesso che cambi da solo** (3.25.0): in Impostazioni → Utenti e accesso scrivi il nuovo indirizzo e
   lo confermi dal collegamento che riceve; con l'app di autenticazione attiva serve anche il suo codice.
+- **Rete dell'ufficio anche con il computer principale spento** (3.26.0): gli altri computer tengono una copia
+  dei dati e continuano a lavorare; quando il principale torna gli mandano il lavoro e ti dicono che cosa è cambiato.
+- **Canale diretto di Nanus anche dall'app desktop** (3.26.0): con la licenza invii e ricevi le fatture
+  elettroniche con il codice destinatario 18IE4LL, senza PEC né intermediari; serve internet solo per inviare e ricevere.
 - **Un anno in un clic** (3.23.0): accanto alla ricerca degli elenchi scegli Tutto, l'anno in corso, quello prima
   o un altro anno in cui hai documenti, e vedi subito che cosa hai venduto o comprato, con i totali.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
@@ -383,6 +387,10 @@ This repository only hosts the **desktop app installers**.
   computer in the office (local network, even without the internet). You can change the choice in the settings.
 - **A sign-in email you change yourself** (3.25.0): in Settings → Users and sign-in you enter the new address and
   confirm it from the link it receives; with an authenticator app on, its code is needed too.
+- **Office network even when the main computer is off** (3.26.0): the other computers keep a copy of the data
+  and carry on working; when the main one is back they send it the work and tell you what changed.
+- **Nanus's direct channel from the desktop app too** (3.26.0): with a licence you send and receive e-invoices
+  with recipient code 18IE4LL, with no PEC mailbox or intermediary; the internet is needed only to send and receive.
 - **One year in one click** (3.23.0): next to the search of every dated list you choose All, the current year, the
   previous one or any other year with documents, and see at once what you sold or bought, with the totals.
 - **Keeps working when the internet goes down** (3.18.0): the desktop app connected to the cloud (paid plans)
