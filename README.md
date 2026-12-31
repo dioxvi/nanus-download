@@ -200,6 +200,14 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   dei dati e continuano a lavorare; quando il principale torna gli mandano il lavoro e ti dicono che cosa è cambiato.
 - **Canale diretto di Nanus anche dall'app desktop** (3.26.0): con la licenza invii e ricevi le fatture
   elettroniche con il codice destinatario 18IE4LL, senza PEC né intermediari; serve internet solo per inviare e ricevere.
+- **Produzione con la distinta base e gruppi di prodotti** (3.27.0): Nanus scarica i componenti, carica il prodotto
+  assemblato al loro costo e ti dice quanti ne puoi fare. Con un gruppo entrano nel documento tutti i componenti.
+- **Listini con la formula** (3.27.0): un listino parte dal prezzo base, dal costo o da un altro listino, con
+  percentuale, importo fisso e arrotondamento.
+- **Banco a tocco e tessera cliente** (3.27.0): tasti grandi per categoria e articolo, importi rapidi per i contanti
+  e una tessera con codice a barre che mette il cliente sulla vendita.
+- **Elenchi raggruppati** (3.27.0): per cliente, per stato o per mese, ogni gruppo con i suoi subtotali.
+- **Maiuscole a posto** (3.27.0): «Normalizza maiuscole» sistema nome e indirizzo arrivati tutti in maiuscolo.
 - **Un anno in un clic** (3.23.0): accanto alla ricerca degli elenchi scegli Tutto, l'anno in corso, quello prima
   o un altro anno in cui hai documenti, e vedi subito che cosa hai venduto o comprato, con i totali.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
@@ -391,6 +399,14 @@ This repository only hosts the **desktop app installers**.
   and carry on working; when the main one is back they send it the work and tell you what changed.
 - **Nanus's direct channel from the desktop app too** (3.26.0): with a licence you send and receive e-invoices
   with recipient code 18IE4LL, with no PEC mailbox or intermediary; the internet is needed only to send and receive.
+- **Production with a bill of materials and product groups** (3.27.0): Nanus unloads the components, loads the
+  assembled product at their cost and tells you how many you can make. A group adds all its components to the document.
+- **Price lists with a formula** (3.27.0): a list starts from the base price, the cost or another price list, with a
+  percentage, a fixed amount and rounding.
+- **Touch Counter and customer card** (3.27.0): large keys by category and item, quick cash amounts and a card with a
+  barcode that puts the customer on the sale.
+- **Grouped lists** (3.27.0): by customer, by status or by month, each group with its subtotals.
+- **Capital letters tidied up** (3.27.0): "Fix capital letters" corrects names and addresses written all in capitals.
 - **One year in one click** (3.23.0): next to the search of every dated list you choose All, the current year, the
   previous one or any other year with documents, and see at once what you sold or bought, with the totals.
 - **Keeps working when the internet goes down** (3.18.0): the desktop app connected to the cloud (paid plans)
