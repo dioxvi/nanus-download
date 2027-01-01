@@ -212,6 +212,8 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   quanti vuoi, completi o solo per il magazzino, anche con una password. All'avvio scegli quale aprire.
 - **Un testo per ogni email** (3.28.0): fattura, preventivo, DDT, sollecito e gli altri documenti hanno ognuno il
   proprio testo, e un'etichetta dice se la posta in uscita funziona o che cosa correggere.
+- **Fattura d'acconto dall'ordine** (3.29.0): scegli una percentuale o un importo e la fattura è pronta. Quando poi
+  fatturi la merce, dall'ordine o dai DDT, l'acconto viene tolto da solo, con il riferimento alla sua fattura.
 - **Un anno in un clic** (3.23.0): accanto alla ricerca degli elenchi scegli Tutto, l'anno in corso, quello prima
   o un altro anno in cui hai documenti, e vedi subito che cosa hai venduto o comprato, con i totali.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
@@ -415,6 +417,8 @@ This repository only hosts the **desktop app installers**.
   as many as you like, in full or for the warehouse only, with a password too. At start-up you choose which to open.
 - **A text for each email** (3.28.0): invoices, quotes, delivery notes, reminders and the other documents each have
   their own text, and a label tells you whether outgoing mail works or what to fix.
+- **Advance invoice from the order** (3.29.0): choose a percentage or an amount and the invoice is ready. When you
+  later invoice the goods, from the order or the delivery notes, the advance is deducted by itself, with its reference.
 - **One year in one click** (3.23.0): next to the search of every dated list you choose All, the current year, the
   previous one or any other year with documents, and see at once what you sold or bought, with the totals.
 - **Keeps working when the internet goes down** (3.18.0): the desktop app connected to the cloud (paid plans)
