@@ -208,6 +208,10 @@ sha256sum --ignore-missing -c SHA256SUMS.txt
   e una tessera con codice a barre che mette il cliente sulla vendita.
 - **Elenchi raggruppati** (3.27.0): per cliente, per stato o per mese, ogni gruppo con i suoi subtotali.
 - **Maiuscole a posto** (3.27.0): «Normalizza maiuscole» sistema nome e indirizzo arrivati tutti in maiuscolo.
+- **Archivi su chiavetta, disco esterno o NAS** (3.28.0): in Impostazioni → Importazione e backup → Archivi ne crei
+  quanti vuoi, completi o solo per il magazzino, anche con una password. All'avvio scegli quale aprire.
+- **Un testo per ogni email** (3.28.0): fattura, preventivo, DDT, sollecito e gli altri documenti hanno ognuno il
+  proprio testo, e un'etichetta dice se la posta in uscita funziona o che cosa correggere.
 - **Un anno in un clic** (3.23.0): accanto alla ricerca degli elenchi scegli Tutto, l'anno in corso, quello prima
   o un altro anno in cui hai documenti, e vedi subito che cosa hai venduto o comprato, con i totali.
 - **Fatture dei fornitori** registrate con «Registra» (conto di costo, rate, data di competenza IVA) e
@@ -407,6 +411,10 @@ This repository only hosts the **desktop app installers**.
   barcode that puts the customer on the sale.
 - **Grouped lists** (3.27.0): by customer, by status or by month, each group with its subtotals.
 - **Capital letters tidied up** (3.27.0): "Fix capital letters" corrects names and addresses written all in capitals.
+- **Archives on a USB stick, external disk or NAS** (3.28.0): in Settings → Import and backup → Archives you create
+  as many as you like, in full or for the warehouse only, with a password too. At start-up you choose which to open.
+- **A text for each email** (3.28.0): invoices, quotes, delivery notes, reminders and the other documents each have
+  their own text, and a label tells you whether outgoing mail works or what to fix.
 - **One year in one click** (3.23.0): next to the search of every dated list you choose All, the current year, the
   previous one or any other year with documents, and see at once what you sold or bought, with the totals.
 - **Keeps working when the internet goes down** (3.18.0): the desktop app connected to the cloud (paid plans)
